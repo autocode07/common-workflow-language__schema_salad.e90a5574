@@ -1,4 +1,4 @@
-mypy==0.910
+mypy==1.18.2
 black>=19.10b0
 types-pkg_resources
 types-requests
